@@ -1,3 +1,3 @@
-|  | **Navigation** |  |
+|  | <h2>Navigation</h2> |  |
 |:-:|:-:|:-:|
 | [![Home](https://raw.githubusercontent.com/Umbra-Aeterna-Labs/PhasePharmer/master/wiki/home-icon.png)Home](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki) | [![Setup](https://raw.githubusercontent.com/Umbra-Aeterna-Labs/PhasePharmer/master/wiki/setup-icon.png)Setup](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/setup) | [![Usage](https://raw.githubusercontent.com/Umbra-Aeterna-Labs/PhasePharmer/master/wiki/info-icon.png)Usage](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/usage) |
