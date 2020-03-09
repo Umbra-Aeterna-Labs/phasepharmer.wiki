@@ -10,4 +10,4 @@ Phase Pharmer local installation instructions
 
 ***
 
-*Afterwards, check out the [Usage](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/usage) page for instructions on how to use Phase Pharmer*
+*Check out the [Usage](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/usage) page for instructions on how to use Phase Pharmer*
