@@ -1,3 +1,9 @@
 # Phase Pharmer Wiki
 
-Use the nav buttons below to browse
+Use the navigation panel below to browse the wiki pages.
+
+***
+
+For instructions on running Phase Pharmer locally, see [Setup](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/setup)
+
+For instructions on using the app, see [Usage](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/usage)
