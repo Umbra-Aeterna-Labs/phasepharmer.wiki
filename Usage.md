@@ -17,7 +17,7 @@ See [Setup](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/Setup) for i
 3. Choose a mushroom to configure the timer
 4. Pick a box type if not done already
 5a. Click "Set Timer" to start the box timer at that instant, or...
-5b. Enter an existing timer in "hours:minutes:seconds" format and click "Set Timer"
+5b. (experimental!) Enter an existing timer in "hours:minutes:seconds" format and click "Set Timer"
 6. Select another box to show what is growing and how much time is left
 
 ***
