@@ -17,8 +17,8 @@ Instructions on using PhasePharmer:
 2.  Select a box number (up to 12 individual timers available)
 3.  Choose a mushroom to configure the timer
 4.  Pick a box type if not done already
-    i.  Click "Set Timer" to start the box timer at that instant
-    ii. Enter an existing timer in "days hours minutes seconds" format and click "Custom Timer"
+    1.  Click "Set Timer" to start the box timer at that instant
+    2. Enter an existing timer in "days hours minutes seconds" format and click "Custom Timer"
 5.  App automatically updates timers every second
 
 ***
