@@ -1,8 +1,6 @@
 # PhasePharmer Wiki
 
-Please read all instructions before visiting the [live web app](https://phasepharmer.app)
-
-***
+Please read all instructions before visiting the [live web app](https://phasepharmer.app):
 
 #### Grow Times and Substrates
 1.  Select the desired phase from the drop-down
@@ -18,7 +16,7 @@ Please read all instructions before visiting the [live web app](https://phasepha
     2. Enter an existing timer in "days hours minutes seconds" format and click "Custom Timer"
 5.  App automatically updates timers every second
 
-***
+---
 
 *Have a question?*
 All inquiries should be directed to [umbra.aeterna.labs@protonmail.com](umbra.aeterna.labs@protonmail.com)
