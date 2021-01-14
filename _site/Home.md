@@ -19,4 +19,4 @@ Please read all instructions before visiting the [live web app](https://phasepha
 ---
 
 *Have a question?*
-All inquiries should be directed to [umbra.aeterna.labs@protonmail.com](umbra.aeterna.labs@protonmail.com)
+App inquiries should be directed to [umbra.aeterna.labs@protonmail.com](umbra.aeterna.labs@protonmail.com)
