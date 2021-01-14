@@ -1,9 +1,8 @@
 # Usage
 
-Instructions on using PhasePharmer:
+Instructions for Using PhasePharmer:
 
-* Visit the [live web app](https://phasepharmer.app) for immediate gratification
-* See [Setup](https://github.com/Umbra-Aeterna-Labs/PhasePharmer/wiki/Setup) for instructions on running this app on your local machine
+* Visit the [live web app](https://phasepharmer.app)
 
 ***
 
