@@ -1,6 +1,6 @@
 # PhasePharmer Wiki
 
-Please read all instructions before visiting the [live web app](https://phasepharmer.app):
+Please read all instructions before visiting the [live web app](https://umbra-aeterna-labs.github.io/phasepharmer):
 
 #### Grow Times and Substrates
 1.  Select the desired phase from the drop-down
